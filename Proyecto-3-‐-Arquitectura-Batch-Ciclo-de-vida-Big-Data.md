@@ -98,7 +98,7 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
 
  * Detalles para la limpieza de datos
 
-# 3. Ambiente de ejecución
+# 4. Ambiente de ejecución
 
  * Lenguaje: Python 3.12
 
