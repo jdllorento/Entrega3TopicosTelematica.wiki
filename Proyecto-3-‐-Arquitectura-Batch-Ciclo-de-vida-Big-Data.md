@@ -39,6 +39,14 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
 
  * Dataprep automático tomando el archivo más reciente de la zona raw y subiendo el resultado a la zona trusted usando steps en el cluster
 
+ * Pruebas exitosas de la etapa de dataprep con archivos reales descargados automáticamente.
+
+ * Validación de limpieza y transformación de datos con Spark DataFrame.
+
+ * Implementación de validación de archivos duplicados por fecha.
+
+ * Aplicación de buenas prácticas como eliminación de archivos temporales tras el uso.
+
 ## 1.2. ¿Qué aspectos NO se cumplieron?
 
  * No se logró una automatización al 100% del pipeline debido a limitaciones de AWS, explicado más adelante
@@ -62,6 +70,8 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
  * Lenguaje principal: Python 3.12
 
  * Librerías: boto3, pyspark, os
+
+ * Configuración de Java en la instancia (JAVA_HOME, versión 11).
 
  * Entorno virtual: venv
 
@@ -93,6 +103,8 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
  * Bucket S3
 
  * Fuente de datos
+
+ * start_date en el script de ingesta.
 
  * Variables a descargar
 
