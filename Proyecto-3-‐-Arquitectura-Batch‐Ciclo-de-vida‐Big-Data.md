@@ -51,6 +51,8 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
 
  * No se logró una automatización al 100% del pipeline debido a limitaciones de AWS, explicado más adelante
 
+ * No se implementó la visualización de los datos refinados usando Athena
+
 # 2. Información general de diseño de alto nivel, arquitectura, patrones, mejores prácticas utilizadas.
 
  * Arquitectura de procesamiento por lotes
