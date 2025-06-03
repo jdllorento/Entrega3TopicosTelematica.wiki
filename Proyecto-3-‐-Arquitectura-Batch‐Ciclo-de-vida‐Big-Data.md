@@ -96,6 +96,10 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
 4. Ejecución de step de dataprep y subida a la zona trusted del bucket.
 
 ## Capturas de funcionamiento
+![image](https://github.com/user-attachments/assets/493148a7-fa06-438c-a04d-f26cf71a706d)
+![image](https://github.com/user-attachments/assets/db269e0f-6cdd-4d52-b1fa-d2a5b2db8477)
+![image](https://github.com/user-attachments/assets/cb32f8e0-3e8c-493f-8b37-28d059001761)
+![image](https://github.com/user-attachments/assets/2a602307-a818-4201-9f05-ba6b6a66e863)
 
 
 ## Parámetros configurables
@@ -121,9 +125,6 @@ El objetivo de este proyecto es el desarrollo de un prototipo más cercano a un 
  * Instancias m5.xlarge en el cluster EMR
 
  * Almacenamiento en bucket S3
-
-## IPs
-
 
 # 5. Otra información relevante
 
